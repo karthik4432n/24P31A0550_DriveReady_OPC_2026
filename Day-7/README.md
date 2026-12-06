@@ -1,5 +1,6 @@
 # Agentic AI — Day 7: VS Code Project & Owner Approval
 
+
 ## 🎯 Goal of the Day
 Move the Sweet Crumbs assistant out of a single Colab notebook into a
 VS Code style project, and add a human step in the workflow: an order
